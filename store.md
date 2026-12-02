@@ -35,7 +35,7 @@ Players do not need an Adventure Recast account to open a character sheet: the G
 - Chapter reading with GM notes, maps, illustrations, and character information.
 - Map-based scene creation and image sharing on the Owlbear tabletop.
 - Editable player character, NPC, and creature sheets.
-- Character token generation and placement. AI token generation uses Adventure Recast credits; placing an existing token does not.
+- Place a character token already saved in the room’s play copy. The GM can add copies and show, hide, or remove them together in the current scene.
 - Shared music and sound effects. Each participant enables audio playback for their own browser.
 - Real-time voice and video calls inside Owlbear Rodeo, with a movable camera window, microphone mute, optional camera, and individual participant volume controls.
 
